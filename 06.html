@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TABLAS</title>
+</head>
+<body>
+<center>
+    <h1>TABLAS</h1>
+    
+    <p align="justify">
+        Las tablas organizan datos en filas y columnas usando &lt;table&gt;. Dentro se usan &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;, &lt;tr&gt;, &lt;th&gt; y &lt;td&gt;.
+    </p>
+
+    <h2>Estructura básica</h2>
+    <p>
+        &lt;table border="1"&gt;<br>
+        &nbsp;&nbsp;&lt;thead&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Edad&lt;/th&gt;&lt;/tr&gt;<br>
+        &nbsp;&nbsp;&lt;/thead&gt;<br>
+        &nbsp;&nbsp;&lt;tbody&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;21&lt;/td&gt;&lt;/tr&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;tr&gt;&lt;td&gt;Luis&lt;/td&gt;&lt;td&gt;23&lt;/td&gt;&lt;/tr&gt;<br>
+        &nbsp;&nbsp;&lt;/tbody&gt;<br>
+        &lt;/table&gt;
+    </p>
+
+    <table border="1">
+        <thead>
+            <tr><th>Nombre</th><th>Edad</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Ana</td><td>21</td></tr>
+            <tr><td>Luis</td><td>23</td></tr>
+        </tbody>
+    </table>
+    
+
+    <h2>Celdas combinadas</h2>
+    <p align="justify">Usa <strong>colspan</strong> para combinar columnas y <strong>rowspan</strong> para combinar filas.</p>
+    <table border="1">
+        <tr>
+            <th colspan="2">Encabezado combinado</th>
+        </tr>
+        <tr>
+            <td>Izquierda</td>
+            <td>Derecha</td>
+        </tr>
+        <tr>
+            <td rowspan="2">Alto</td>
+            <td>Arriba</td>
+        </tr>
+        <tr>
+            <td>Abajo</td>
+        </tr>
+    </table>
+
+    <h2>Accesibilidad y estilos</h2>
+    <p align="justify">- Agrega un &lt;caption&gt; para describir la tabla.</p>
+    <p align="justify">- Usa &lt;th scope="col"&gt; y &lt;th scope="row"&gt; para ayudar a lectores de pantalla.</p>
+    <p align="justify">- Evita tablas para maquetar páginas. Úsalas solo para datos tabulares.</p>
+    
+    <p>
+        Ejemplo con caption y scope:<br>
+        &lt;table border="1"&gt;<br>
+        &nbsp;&nbsp;&lt;caption&gt;Edades por persona&lt;/caption&gt;<br>
+        &nbsp;&nbsp;&lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;Nombre&lt;/th&gt;&lt;th scope="col"&gt;Edad&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;<br>
+        &nbsp;&nbsp;&lt;tbody&gt;&lt;tr&gt;&lt;th scope="row"&gt;Ana&lt;/th&gt;&lt;td&gt;21&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;<br>
+        &lt;/table&gt;
+    </p>
+
+</center>
+
+    <a href="index.html">SABANA</a>
+</body>
+</html>
+

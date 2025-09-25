@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMÁGENES</title>
+</head>
+<body>
+<center>
+    <h1>IMÁGENES</h1>
+    
+    <p align="justify">
+        La etiqueta &lt;img&gt; inserta imágenes en la página. Es una etiqueta <strong>vacía</strong> (no tiene cierre) que requiere al menos los atributos <strong>src</strong> y <strong>alt</strong>.
+    </p>
+
+    <h2>Ejemplo básico</h2>
+    <p>
+        &lt;img src="imagen.jpg" alt="Descripción de la imagen" width="300" height="200"&gt;
+    </p>
+    
+    <img src="si x2.jpg" alt="Imagen de ejemplo con texto" width="300" height="200">
+
+    <h2>Atributos importantes</h2>
+    <p align="justify"><strong>src</strong>: ruta de la imagen (obligatorio).</p>
+    <p align="justify"><strong>alt</strong>: texto alternativo para accesibilidad (obligatorio).</p>
+    <p align="justify"><strong>width</strong> y <strong>height</strong>: dimensiones (opcional, pero recomendado).</p>
+    <p align="justify"><strong>title</strong>: texto que aparece al pasar el mouse.</p>
+    <p align="justify"><strong>loading</strong>: "lazy" para carga diferida.</p>
+
+    <h2>Formatos de imagen</h2>
+    <p align="justify"><strong>JPEG</strong>: fotos con muchos colores, comprimido.</p>
+    <p align="justify"><strong>PNG</strong>: transparencias, gráficos con pocos colores.</p>
+    <p align="justify"><strong>GIF</strong>: animaciones simples, pocos colores.</p>
+    <p align="justify"><strong>WebP</strong>: formato moderno, mejor compresión.</p>
+    <p align="justify"><strong>SVG</strong>: gráficos vectoriales, escalables.</p>
+
+    <h2>Imágenes responsivas</h2>
+    <p align="justify">Para que las imágenes se adapten al tamaño de pantalla:</p>
+    <p>
+        &lt;img src="imagen.jpg" alt="Descripción" style="max-width: 100%; height: auto;"&gt;
+    </p>
+    
+    <img src="ten.jpg" alt="Imagen responsiva" style="max-width: 100%; height: auto;">
+
+    <h2>Elemento figure</h2>
+    <p align="justify">Para imágenes con descripción, usa &lt;figure&gt; y &lt;figcaption&gt;:</p>
+    <p>
+        &lt;figure&gt;<br>
+        &nbsp;&nbsp;&lt;img src="imagen.jpg" alt="Descripción"&gt;<br>
+        &nbsp;&nbsp;&lt;figcaption&gt;Descripción de la imagen&lt;/figcaption&gt;<br>
+        &lt;/figure&gt;
+    </p>
+    
+    <figure>
+        <img src="Imagen de WhatsApp 2025-03-31 a las 06.14.29_c72582b3.jpg" alt="Ejemplo de figure">
+        <figcaption>Esta es una imagen con descripción usando figure</figcaption>
+    </figure>
+
+    <h2>Mapas de imagen</h2>
+    <p align="justify">Para crear áreas clicables en una imagen:</p>
+    <p>
+        &lt;img src="imagen.jpg" usemap="#mapa"&gt;<br>
+        &lt;map name="mapa"&gt;<br>
+        &nbsp;&nbsp;&lt;area shape="rect" coords="0,0,100,100" href="pagina1.html" alt="Área 1"&gt;<br>
+        &nbsp;&nbsp;&lt;area shape="circle" coords="150,150,50" href="pagina2.html" alt="Área 2"&gt;<br>
+        &lt;/map&gt;
+    </p>
+
+    <h2>Consejos de optimización</h2>
+    <p align="justify">- Usa el formato correcto para cada tipo de imagen.</p>
+    <p align="justify">- Optimiza el tamaño del archivo sin perder calidad.</p>
+    <p align="justify">- Siempre incluye el atributo <strong>alt</strong> descriptivo.</p>
+    <p align="justify">- Considera usar <strong>loading="lazy"</strong> para imágenes que no están visibles inicialmente.</p>
+    <p align="justify">- Especifica dimensiones para evitar cambios de layout.</p>
+
+    <h2>Ejemplo con múltiples atributos</h2>
+    <p>
+        &lt;img src="foto.jpg" alt="Paisaje montañoso" width="400" height="300" title="Haz clic para ampliar" loading="lazy"&gt;
+    </p>
+
+</center>
+
+    <a href="index.html">SABANA</a>
+</body>
+</html>

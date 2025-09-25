@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORMULARIOS</title>
+</head>
+<body>
+<center>
+    <h1>FORMULARIOS</h1>
+    
+    <p align="justify">
+        Un formulario usa &lt;form&gt; y controles como &lt;input&gt;, &lt;select&gt;, &lt;textarea&gt; y &lt;button&gt;.
+    </p>
+
+    <h2>Ejemplo básico</h2>
+    <p>
+        &lt;form action="#" method="post"&gt;<br>
+        &nbsp;&nbsp;&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;<br>
+        &nbsp;&nbsp;&lt;input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required&gt;<br>
+        &nbsp;&nbsp;&lt;label for="email"&gt;Email:&lt;/label&gt;<br>
+        &nbsp;&nbsp;&lt;input id="email" name="email" type="email" placeholder="tu@correo.com" required&gt;<br>
+        &nbsp;&nbsp;&lt;label for="pais"&gt;País:&lt;/label&gt;<br>
+        &nbsp;&nbsp;&lt;select id="pais" name="pais"&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option value="mx"&gt;México&lt;/option&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option value="co"&gt;Colombia&lt;/option&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option value="ar"&gt;Argentina&lt;/option&gt;<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&lt;option value="es"&gt;España&lt;/option&gt;<br>
+        &nbsp;&nbsp;&lt;/select&gt;<br>
+        &nbsp;&nbsp;&lt;label for="mensaje"&gt;Mensaje:&lt;/label&gt;<br>
+        &nbsp;&nbsp;&lt;textarea id="mensaje" name="mensaje" rows="4" cols="30"&gt;&lt;/textarea&gt;<br>
+        &nbsp;&nbsp;&lt;button type="submit"&gt;Enviar&lt;/button&gt;<br>
+        &lt;/form&gt;
+    </p>
+
+    <form action="#" method="post">
+        <p align="justify"><strong>Nota</strong>: <strong>name</strong> es el nombre del campo que se enviará al servidor. <strong>method</strong> puede ser <strong>GET</strong> (se envían datos en la URL) o <strong>POST</strong> (se envían en el cuerpo de la petición).</p>
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+        <br>
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email" placeholder="tu@correo.com" required>
+        <br>
+        <label for="pais">País:</label>
+        <select id="pais" name="pais">
+            <option value="mx">México</option>
+            <option value="co">Colombia</option>
+            <option value="ar">Argentina</option>
+            <option value="es">España</option>
+        </select>
+        <br>
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="4" cols="30"></textarea>
+        <br>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <h2>Tipos comunes de input</h2>
+    <p align="justify">&lt;input type="text"&gt;, &lt;email&gt;, &lt;password&gt;, &lt;number&gt;, &lt;date&gt;, &lt;checkbox&gt;, &lt;radio&gt;, &lt;file&gt;.</p>
+    <p>
+        Ejemplo rápido:<br>
+        &lt;label&gt;Suscribirse&lt;/label&gt; &lt;input type="checkbox" name="suscrito"&gt;<br>
+        &lt;label&gt;Género&lt;/label&gt; &lt;input type="radio" name="genero" value="f"&gt; F &lt;input type="radio" name="genero" value="m"&gt; M
+    </p>
+    
+
+    <h2>Consejos</h2>
+    <p align="justify">- Relaciona cada &lt;label&gt; con su control mediante el atributo <strong>for</strong>.</p>
+    <p align="justify">- Usa <strong>required</strong>, <strong>min</strong>, <strong>max</strong>, <strong>pattern</strong> para validaciones básicas.</p>
+    <p align="justify">- No olvides el atributo <strong>name</strong> en los inputs, sin él no se envían valores.</p>
+
+</center>
+
+    <a href="index.html">SABANA</a>
+</body>
+</html>
+

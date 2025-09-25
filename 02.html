@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESTRUCTURA BASICA</title>
+</head>
+<body>
+<center>
+    <h1>ESTRUCTURA BÁSICA DEL HTML</h1>
+    
+    <p align="justify">
+        &lt;!DOCTYPE html&gt;
+    </p>
+    <p align="justify">
+       Esta línea declara el tipo de documento. Indica al navegador que este es un documento HTML5, la versión más reciente de HTML.
+    </p>
+    
+    <p align="justify">
+        &lt;html lang="en"&gt;
+    </p>
+    <p align="justify">
+      Esta es la etiqueta raíz que contiene todo el contenido HTML. El atributo lang="en" especifica que el idioma del documento es inglés.
+    </p>
+
+    <p align="justify"><strong>¿Qué es una etiqueta?</strong> Una etiqueta suele tener apertura y cierre: &lt;etiqueta&gt;contenido&lt;/etiqueta&gt;. Algunas son <em>vacías</em> (no tienen contenido), por ejemplo &lt;br&gt; o &lt;img&gt;.</p>
+    <p align="justify"><strong>¿Qué es un atributo?</strong> Es información extra dentro de la apertura: &lt;img <strong>src="..." alt="..."</strong>&gt;. La forma general es <strong>nombre="valor"</strong>.</p>
+
+    <img src="https://www.w3schools.com/html/img_sem_elements.gif" alt="Estructura básica de HTML" width="400">
+
+    <p align="justify">
+        &lt;head&gt;
+    </p>
+    <p align="justify">
+      Esta sección contiene metadatos (información sobre el documento) que no se muestra directamente en la página, pero es importante para el navegador y los motores de búsqueda.
+    </p>
+
+    <p align="justify">
+        &lt;meta charset="UTF-8"&gt;
+    </p>
+    <p align="justify">
+      Define la codificación de caracteres como UTF-8, que incluye la mayoría de caracteres de todos los idiomas, evitando problemas de visualización.
+    </p>
+
+     <p align="justify">
+        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    </p>
+    <p align="justify">
+      Hace que la página sea responsive (se adapte a diferentes tamaños de pantalla). width=device-width establece el ancho según el dispositivo y initial-scale=1.0 establece el nivel de zoom inicial.
+    </p>
+
+    <p align="justify">
+        &lt;title&gt;Document&lt;/title&gt;
+    </p>
+    <p align="justify">
+      Define el título de la página que aparece en la pestaña del navegador. "Document" es el título por defecto.
+    </p>
+
+    <p align="justify">
+        &lt;/head&gt;
+    </p>
+    <p align="justify">
+        Cierra la sección head.
+    </p>
+
+    <p align="justify">
+        &lt;body&gt;
+    </p>
+    <p align="justify">
+        Contiene todo el contenido visible de la página web (texto, imágenes, enlaces, etc.).
+    </p>
+
+    <p align="justify">
+        &lt;/body&gt;
+    </p>
+    <p align="justify">
+        Cierra la sección body.
+    </p>
+
+    <p align="justify">
+        &lt;/html&gt;
+    </p>
+    <p align="justify">
+        Cierra la etiqueta raíz html, indicando el final del documento.
+    </p>
+
+    <img src="data:image/jpeg;base64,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" alt="Ejemplo de código HTML" width="500">
+
+    <h2>Consejos para principiantes</h2>
+    <p align="justify">- Escribe el documento en este orden: <strong>!DOCTYPE → html → head → body</strong>.</p>
+    <p align="justify">- Indenta (mueve a la derecha) el contenido anidado para leer mejor.</p>
+    <p align="justify">- Usa comentarios para anotar: &lt;!-- Esto es un comentario --&gt; (no se muestra en la página).</p>
+
+</center> 
+
+    <a href="index.html">SABANA</a>
+
+</body>
+</html>

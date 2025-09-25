@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTROS ELEMENTOS</title>
+</head>
+<body>
+<center>
+    <h1>OTRAS ETIQUETAS</h1>
+    
+    <p align="justify">
+        Estas son etiquetas adicionales importantes en HTML que complementan las funcionalidades básicas del lenguaje.
+    </p>
+
+    <h2>Etiquetas de contenido</h2>
+    
+    <p align="justify"><strong>&lt;div&gt;</strong>: contenedor genérico para agrupar elementos. No tiene significado semántico.</p>
+    <p>
+        &lt;div class="contenedor"&gt;<br>
+        &nbsp;&nbsp;&lt;p&gt;Contenido agrupado&lt;/p&gt;<br>
+        &lt;/div&gt;
+    </p>
+    <div style="border: 1px solid #ccc; padding: 10px; margin: 10px;">
+        <p>Contenido agrupado en un div</p>
+    </div>
+
+    <p align="justify"><strong>&lt;iframe&gt;</strong>: incrusta otra página web dentro de la actual.</p>
+    <p>
+        &lt;iframe src="https://www.google.com/maps..." width="300" height="200"&gt;&lt;/iframe&gt;
+    </p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1877.8649434889778!2d-98.97217967256162!3d19.72412086141512!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1924db880b35f%3A0xf570ece6fd6cee96!2sCecytem%20Plantel%20Tec%C3%A1mac!5e0!3m2!1ses-419!2smx!4v1758758891541!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <p align="justify"><strong>&lt;embed&gt;</strong>: incrusta contenido multimedia (obsoleto, usar &lt;iframe&gt;).</p>
+    <p>
+        &lt;embed src="archivo.swf" type="application/x-shockwave-flash"&gt;
+    </p>
+
+    <h2>Etiquetas de estilo y script</h2>
+    
+    <p align="justify"><strong>&lt;style&gt;</strong>: define estilos CSS dentro del documento.</p>
+    <p>
+        &lt;style&gt;<br>
+        &nbsp;&nbsp;body { background-color: lightblue; }<br>
+        &nbsp;&nbsp;h1 { color: red; }<br>
+        &lt;/style&gt;
+    </p>
+
+    <p align="justify"><strong>&lt;script&gt;</strong>: incluye código JavaScript.</p>
+    <p>
+        &lt;script&gt;<br>
+        &nbsp;&nbsp;alert("¡Hola mundo!");<br>
+        &lt;/script&gt;
+    </p>
+    <p>
+        &lt;script src="mi-script.js"&gt;&lt;/script&gt;
+    </p>
+
+    <h2>Etiquetas de audio (obsoletas)</h2>
+    
+    <p align="justify"><strong>&lt;bgsound&gt;</strong>: reproduce sonido de fondo (solo Internet Explorer, obsoleto).</p>
+    <p>
+        &lt;bgsound src="musica.wav" loop="infinite"&gt;
+    </p>
+    <p align="justify"><strong>Nota</strong>: Usar &lt;audio&gt; en su lugar.</p>
+
+    <h2>Etiquetas de marcos (obsoletas)</h2>
+    
+    <p align="justify"><strong>&lt;frame&gt;</strong>: define un marco individual (obsoleto).</p>
+    <p>
+        &lt;frameset rows="50%,50%"&gt;<br>
+        &nbsp;&nbsp;&lt;frame src="pagina1.html"&gt;<br>
+        &nbsp;&nbsp;&lt;frame src="pagina2.html"&gt;<br>
+        &lt;/frameset&gt;
+    </p>
+    <p align="justify"><strong>Nota</strong>: Usar &lt;iframe&gt; o CSS Grid/Flexbox en su lugar.</p>
+
+    <h2>Etiquetas de animación (obsoletas)</h2>
+    
+    <p align="justify"><strong>&lt;marquee&gt;</strong>: texto en movimiento (obsoleto).</p>
+    <p>
+        &lt;marquee behavior="scroll" direction="left"&gt;Texto en movimiento&lt;/marquee&gt;
+    </p>
+    <marquee behavior="scroll" direction="left">Texto en movimiento (obsoleto)</marquee>
+    <p align="justify"><strong>Nota</strong>: Usar CSS animations o JavaScript en su lugar.</p>
+
+    <h2>Etiquetas de applets (obsoletas)</h2>
+    
+    <p align="justify"><strong>&lt;applet&gt;</strong>: ejecuta applets de Java (obsoleto).</p>
+    <p>
+        &lt;applet code="MiApplet.class" width="300" height="200"&gt;<br>
+        &nbsp;&nbsp;Tu navegador no soporta applets Java.<br>
+        &lt;/applet&gt;
+    </p>
+    <p align="justify"><strong>Nota</strong>: Java applets están obsoletos. Usar tecnologías web modernas.</p>
+
+    <h2>Consejos importantes</h2>
+    <p align="justify">- <strong>&lt;div&gt;</strong> es muy útil para agrupar elementos y aplicar estilos.</p>
+    <p align="justify">- <strong>&lt;iframe&gt;</strong> es la forma moderna de incrustar contenido externo.</p>
+    <p align="justify">- <strong>&lt;style&gt;</strong> y <strong>&lt;script&gt;</strong> son esenciales para CSS y JavaScript.</p>
+    <p align="justify">- Evita las etiquetas obsoletas como <strong>&lt;marquee&gt;</strong>, <strong>&lt;frame&gt;</strong>, <strong>&lt;bgsound&gt;</strong>.</p>
+    <p align="justify">- Usa alternativas modernas: CSS para animaciones, &lt;iframe&gt; para contenido externo, &lt;audio&gt; para sonido.</p>
+
+</center>
+
+    <a href="index.html">SABANA</a>
+</body>
+</html>
